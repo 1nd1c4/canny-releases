@@ -1,1 +1,0 @@
-# Canny — release downloads
